@@ -5,11 +5,11 @@
 </p>
 
 <p align="left">
-  Linguagens: Desenvolvo em Python e C.
+  Linguagens: Desenvolvo em Python, C e Java.
 </p>
 
 <p align="left">
-  Ferramentas: VS Code e Arduino IDE.
+  Ferramentas: VS Code.
 </p>
 
 <p align="left">
