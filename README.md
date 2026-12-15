@@ -9,7 +9,6 @@ Sou estudante de Ciência da Computação na CESAR School. Gosto de resolver pro
 - Base em lógica de programação, algoritmos e estruturas de dados.
 - Experiência acadêmica com Python, C, Java e orientação a objetos.
 - Experiência com projetos em equipe e versionamento de código com Git.
-- Recife, Pernambuco — Brasil.
 
 ---
 
@@ -58,7 +57,7 @@ Sou estudante de Ciência da Computação na CESAR School. Gosto de resolver pro
 
 <p align="center">
   <img src="assets/sql.svg" width="48" height="48" alt="SQL" title="SQL" /> &nbsp;
-  <img src="https://skillicons.dev/icons?i=pandas&amp;theme=dark" width="48" height="48" alt="Pandas" title="Pandas" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" title="Pandas" /> &nbsp;
   <img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="48" height="48" alt="FastAPI" title="FastAPI" /> &nbsp;
   <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;
 </p>
